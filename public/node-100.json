@@ -1,0 +1,730 @@
+{
+  "root": {
+    "id": "root",
+    "parentId": null,
+    "label": "思维导图根节点",
+    "level": 0,
+    "children": [
+      {
+        "id": "node-1",
+        "parentId": "root",
+        "label": "节点 1",
+        "level": 1,
+        "children": [
+          {
+            "id": "node-6",
+            "parentId": "node-1",
+            "label": "节点 6",
+            "level": 2,
+            "children": [
+              {
+                "id": "node-31",
+                "parentId": "node-6",
+                "label": "节点 31",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-32",
+                "parentId": "node-6",
+                "label": "节点 32",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-33",
+                "parentId": "node-6",
+                "label": "节点 33",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-34",
+                "parentId": "node-6",
+                "label": "节点 34",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-35",
+                "parentId": "node-6",
+                "label": "节点 35",
+                "level": 3,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "node-7",
+            "parentId": "node-1",
+            "label": "节点 7",
+            "level": 2,
+            "children": [
+              {
+                "id": "node-36",
+                "parentId": "node-7",
+                "label": "节点 36",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-37",
+                "parentId": "node-7",
+                "label": "节点 37",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-38",
+                "parentId": "node-7",
+                "label": "节点 38",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-39",
+                "parentId": "node-7",
+                "label": "节点 39",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-40",
+                "parentId": "node-7",
+                "label": "节点 40",
+                "level": 3,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "node-8",
+            "parentId": "node-1",
+            "label": "节点 8",
+            "level": 2,
+            "children": [
+              {
+                "id": "node-41",
+                "parentId": "node-8",
+                "label": "节点 41",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-42",
+                "parentId": "node-8",
+                "label": "节点 42",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-43",
+                "parentId": "node-8",
+                "label": "节点 43",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-44",
+                "parentId": "node-8",
+                "label": "节点 44",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-45",
+                "parentId": "node-8",
+                "label": "节点 45",
+                "level": 3,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "node-9",
+            "parentId": "node-1",
+            "label": "节点 9",
+            "level": 2,
+            "children": [
+              {
+                "id": "node-46",
+                "parentId": "node-9",
+                "label": "节点 46",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-47",
+                "parentId": "node-9",
+                "label": "节点 47",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-48",
+                "parentId": "node-9",
+                "label": "节点 48",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-49",
+                "parentId": "node-9",
+                "label": "节点 49",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-50",
+                "parentId": "node-9",
+                "label": "节点 50",
+                "level": 3,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "node-10",
+            "parentId": "node-1",
+            "label": "节点 10",
+            "level": 2,
+            "children": [
+              {
+                "id": "node-51",
+                "parentId": "node-10",
+                "label": "节点 51",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-52",
+                "parentId": "node-10",
+                "label": "节点 52",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-53",
+                "parentId": "node-10",
+                "label": "节点 53",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-54",
+                "parentId": "node-10",
+                "label": "节点 54",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-55",
+                "parentId": "node-10",
+                "label": "节点 55",
+                "level": 3,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "node-2",
+        "parentId": "root",
+        "label": "节点 2",
+        "level": 1,
+        "children": [
+          {
+            "id": "node-11",
+            "parentId": "node-2",
+            "label": "节点 11",
+            "level": 2,
+            "children": [
+              {
+                "id": "node-56",
+                "parentId": "node-11",
+                "label": "节点 56",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-57",
+                "parentId": "node-11",
+                "label": "节点 57",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-58",
+                "parentId": "node-11",
+                "label": "节点 58",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-59",
+                "parentId": "node-11",
+                "label": "节点 59",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-60",
+                "parentId": "node-11",
+                "label": "节点 60",
+                "level": 3,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "node-12",
+            "parentId": "node-2",
+            "label": "节点 12",
+            "level": 2,
+            "children": [
+              {
+                "id": "node-61",
+                "parentId": "node-12",
+                "label": "节点 61",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-62",
+                "parentId": "node-12",
+                "label": "节点 62",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-63",
+                "parentId": "node-12",
+                "label": "节点 63",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-64",
+                "parentId": "node-12",
+                "label": "节点 64",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-65",
+                "parentId": "node-12",
+                "label": "节点 65",
+                "level": 3,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "node-13",
+            "parentId": "node-2",
+            "label": "节点 13",
+            "level": 2,
+            "children": [
+              {
+                "id": "node-66",
+                "parentId": "node-13",
+                "label": "节点 66",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-67",
+                "parentId": "node-13",
+                "label": "节点 67",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-68",
+                "parentId": "node-13",
+                "label": "节点 68",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-69",
+                "parentId": "node-13",
+                "label": "节点 69",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-70",
+                "parentId": "node-13",
+                "label": "节点 70",
+                "level": 3,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "node-14",
+            "parentId": "node-2",
+            "label": "节点 14",
+            "level": 2,
+            "children": [
+              {
+                "id": "node-71",
+                "parentId": "node-14",
+                "label": "节点 71",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-72",
+                "parentId": "node-14",
+                "label": "节点 72",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-73",
+                "parentId": "node-14",
+                "label": "节点 73",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-74",
+                "parentId": "node-14",
+                "label": "节点 74",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-75",
+                "parentId": "node-14",
+                "label": "节点 75",
+                "level": 3,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "node-15",
+            "parentId": "node-2",
+            "label": "节点 15",
+            "level": 2,
+            "children": [
+              {
+                "id": "node-76",
+                "parentId": "node-15",
+                "label": "节点 76",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-77",
+                "parentId": "node-15",
+                "label": "节点 77",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-78",
+                "parentId": "node-15",
+                "label": "节点 78",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-79",
+                "parentId": "node-15",
+                "label": "节点 79",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-80",
+                "parentId": "node-15",
+                "label": "节点 80",
+                "level": 3,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "node-3",
+        "parentId": "root",
+        "label": "节点 3",
+        "level": 1,
+        "children": [
+          {
+            "id": "node-16",
+            "parentId": "node-3",
+            "label": "节点 16",
+            "level": 2,
+            "children": [
+              {
+                "id": "node-81",
+                "parentId": "node-16",
+                "label": "节点 81",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-82",
+                "parentId": "node-16",
+                "label": "节点 82",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-83",
+                "parentId": "node-16",
+                "label": "节点 83",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-84",
+                "parentId": "node-16",
+                "label": "节点 84",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-85",
+                "parentId": "node-16",
+                "label": "节点 85",
+                "level": 3,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "node-17",
+            "parentId": "node-3",
+            "label": "节点 17",
+            "level": 2,
+            "children": [
+              {
+                "id": "node-86",
+                "parentId": "node-17",
+                "label": "节点 86",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-87",
+                "parentId": "node-17",
+                "label": "节点 87",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-88",
+                "parentId": "node-17",
+                "label": "节点 88",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-89",
+                "parentId": "node-17",
+                "label": "节点 89",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-90",
+                "parentId": "node-17",
+                "label": "节点 90",
+                "level": 3,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "node-18",
+            "parentId": "node-3",
+            "label": "节点 18",
+            "level": 2,
+            "children": [
+              {
+                "id": "node-91",
+                "parentId": "node-18",
+                "label": "节点 91",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-92",
+                "parentId": "node-18",
+                "label": "节点 92",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-93",
+                "parentId": "node-18",
+                "label": "节点 93",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-94",
+                "parentId": "node-18",
+                "label": "节点 94",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-95",
+                "parentId": "node-18",
+                "label": "节点 95",
+                "level": 3,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "node-19",
+            "parentId": "node-3",
+            "label": "节点 19",
+            "level": 2,
+            "children": [
+              {
+                "id": "node-96",
+                "parentId": "node-19",
+                "label": "节点 96",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-97",
+                "parentId": "node-19",
+                "label": "节点 97",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-98",
+                "parentId": "node-19",
+                "label": "节点 98",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-99",
+                "parentId": "node-19",
+                "label": "节点 99",
+                "level": 3,
+                "children": []
+              },
+              {
+                "id": "node-100",
+                "parentId": "node-19",
+                "label": "节点 100",
+                "level": 3,
+                "children": []
+              }
+            ]
+          },
+          {
+            "id": "node-20",
+            "parentId": "node-3",
+            "label": "节点 20",
+            "level": 2,
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "node-4",
+        "parentId": "root",
+        "label": "节点 4",
+        "level": 1,
+        "children": [
+          {
+            "id": "node-21",
+            "parentId": "node-4",
+            "label": "节点 21",
+            "level": 2,
+            "children": []
+          },
+          {
+            "id": "node-22",
+            "parentId": "node-4",
+            "label": "节点 22",
+            "level": 2,
+            "children": []
+          },
+          {
+            "id": "node-23",
+            "parentId": "node-4",
+            "label": "节点 23",
+            "level": 2,
+            "children": []
+          },
+          {
+            "id": "node-24",
+            "parentId": "node-4",
+            "label": "节点 24",
+            "level": 2,
+            "children": []
+          },
+          {
+            "id": "node-25",
+            "parentId": "node-4",
+            "label": "节点 25",
+            "level": 2,
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "node-5",
+        "parentId": "root",
+        "label": "节点 5",
+        "level": 1,
+        "children": [
+          {
+            "id": "node-26",
+            "parentId": "node-5",
+            "label": "节点 26",
+            "level": 2,
+            "children": []
+          },
+          {
+            "id": "node-27",
+            "parentId": "node-5",
+            "label": "节点 27",
+            "level": 2,
+            "children": []
+          },
+          {
+            "id": "node-28",
+            "parentId": "node-5",
+            "label": "节点 28",
+            "level": 2,
+            "children": []
+          },
+          {
+            "id": "node-29",
+            "parentId": "node-5",
+            "label": "节点 29",
+            "level": 2,
+            "children": []
+          },
+          {
+            "id": "node-30",
+            "parentId": "node-5",
+            "label": "节点 30",
+            "level": 2,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "nodeCount": 101
+}

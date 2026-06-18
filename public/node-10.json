@@ -1,0 +1,82 @@
+{
+  "root": {
+    "id": "root",
+    "parentId": null,
+    "label": "思维导图根节点",
+    "level": 0,
+    "children": [
+      {
+        "id": "node-1",
+        "parentId": "root",
+        "label": "节点 1",
+        "level": 1,
+        "children": [
+          {
+            "id": "node-6",
+            "parentId": "node-1",
+            "label": "节点 6",
+            "level": 2,
+            "children": []
+          },
+          {
+            "id": "node-7",
+            "parentId": "node-1",
+            "label": "节点 7",
+            "level": 2,
+            "children": []
+          },
+          {
+            "id": "node-8",
+            "parentId": "node-1",
+            "label": "节点 8",
+            "level": 2,
+            "children": []
+          },
+          {
+            "id": "node-9",
+            "parentId": "node-1",
+            "label": "节点 9",
+            "level": 2,
+            "children": []
+          },
+          {
+            "id": "node-10",
+            "parentId": "node-1",
+            "label": "节点 10",
+            "level": 2,
+            "children": []
+          }
+        ]
+      },
+      {
+        "id": "node-2",
+        "parentId": "root",
+        "label": "节点 2",
+        "level": 1,
+        "children": []
+      },
+      {
+        "id": "node-3",
+        "parentId": "root",
+        "label": "节点 3",
+        "level": 1,
+        "children": []
+      },
+      {
+        "id": "node-4",
+        "parentId": "root",
+        "label": "节点 4",
+        "level": 1,
+        "children": []
+      },
+      {
+        "id": "node-5",
+        "parentId": "root",
+        "label": "节点 5",
+        "level": 1,
+        "children": []
+      }
+    ]
+  },
+  "nodeCount": 11
+}

@@ -1,0 +1,12 @@
+
+node_modules
+package-lock.json
+.vscode/
+.history
+.worktrees/
+uploads/
+.next/
+dist/
+# esbuild worker build 产物 (manifest.json 保留占位，运行时 predev/prebuild 覆盖)
+public/workers/*.js
+public/workers/*.js.map
